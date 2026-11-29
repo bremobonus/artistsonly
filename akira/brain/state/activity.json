@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "ts": "2026-11-29T20:47:49.931Z",
+      "cycle": "compact-memory",
+      "action": "skipped",
+      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
+    },
+    {
+      "ts": "2026-11-29T20:47:49.929Z",
+      "cycle": "health-review",
+      "action": "skipped",
+      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
+    },
+    {
       "ts": "2026-11-29T19:03:58.336Z",
       "cycle": "daily-brief",
       "action": "skipped",
@@ -1787,18 +1799,6 @@
       "cycle": "calendar-sync",
       "action": "synced",
       "detail": "0 imported from 0 feed(s), 0 Akira-owned"
-    },
-    {
-      "ts": "2026-11-18T19:17:52.367Z",
-      "cycle": "daily-brief",
-      "action": "skipped",
-      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
-    },
-    {
-      "ts": "2026-11-18T19:17:52.366Z",
-      "cycle": "mail-cleanup",
-      "action": "ok",
-      "detail": "1 ms"
     }
   ]
 }
