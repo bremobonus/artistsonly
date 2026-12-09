@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:13:58.768Z",
+  "generatedAt": "2026-12-09T16:22:26.670Z",
   "assistant": {
     "name": "Akira",
     "email": "akira@artistsonly.io",
@@ -12,10 +12,10 @@
   },
   "now": {
     "lastCycle": {
-      "ts": "2026-12-09T15:13:58.765Z",
-      "cycle": "heartbeat",
-      "action": "ok",
-      "detail": "5 ms"
+      "ts": "2026-12-09T16:22:26.669Z",
+      "cycle": "web-monitor",
+      "action": "skipped",
+      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
     },
     "nextCycles": [
       {
@@ -411,6 +411,12 @@
   ],
   "activity": [
     {
+      "ts": "2026-12-09T16:22:26.669Z",
+      "cycle": "web-monitor",
+      "action": "skipped",
+      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
+    },
+    {
       "ts": "2026-12-09T15:13:58.765Z",
       "cycle": "heartbeat",
       "action": "ok",
@@ -761,12 +767,6 @@
     {
       "ts": "2026-12-06T20:50:08.562Z",
       "cycle": "health-review",
-      "action": "skipped",
-      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
-    },
-    {
-      "ts": "2026-12-06T19:07:13.294Z",
-      "cycle": "daily-brief",
       "action": "skipped",
       "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
     }
