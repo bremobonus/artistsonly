@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:43:07.617Z",
+  "generatedAt": "2026-12-22T17:53:34.784Z",
   "assistant": {
     "name": "Akira",
     "email": "akira@artistsonly.io",
@@ -12,10 +12,10 @@
   },
   "now": {
     "lastCycle": {
-      "ts": "2026-12-22T15:43:07.615Z",
-      "cycle": "heartbeat",
-      "action": "ok",
-      "detail": "4 ms"
+      "ts": "2026-12-22T17:53:34.783Z",
+      "cycle": "daily-brief",
+      "action": "skipped",
+      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
     },
     "nextCycles": [
       {
@@ -411,6 +411,54 @@
   ],
   "activity": [
     {
+      "ts": "2026-12-22T17:53:34.783Z",
+      "cycle": "daily-brief",
+      "action": "skipped",
+      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
+    },
+    {
+      "ts": "2026-12-22T17:53:34.782Z",
+      "cycle": "mail-cleanup",
+      "action": "ok",
+      "detail": "2 ms"
+    },
+    {
+      "ts": "2026-12-22T17:53:34.781Z",
+      "cycle": "mail-cleanup",
+      "action": "skipped",
+      "detail": "CLEANUP_GMAIL_ADDRESS plus CLEANUP_GOOGLE_REFRESH_TOKEN (with a Google OAuth client) or CLEANUP_GMAIL_APP_PASSWORD not set"
+    },
+    {
+      "ts": "2026-12-22T17:53:34.780Z",
+      "cycle": "heartbeat",
+      "action": "ok",
+      "detail": "4 ms"
+    },
+    {
+      "ts": "2026-12-22T17:53:34.776Z",
+      "cycle": "reminders",
+      "action": "checked",
+      "detail": "0 fired, 0 open"
+    },
+    {
+      "ts": "2026-12-22T17:53:34.775Z",
+      "cycle": "process-inbox",
+      "action": "idle",
+      "detail": "inbox empty"
+    },
+    {
+      "ts": "2026-12-22T17:53:34.774Z",
+      "cycle": "gmail-sync",
+      "action": "skipped",
+      "detail": "Google not configured (GOOGLE_CLIENT_ID/SECRET/REFRESH_TOKEN)"
+    },
+    {
+      "ts": "2026-12-22T17:53:34.773Z",
+      "cycle": "calendar-sync",
+      "action": "synced",
+      "detail": "0 imported from 0 feed(s), 0 Akira-owned"
+    },
+    {
       "ts": "2026-12-22T15:43:07.615Z",
       "cycle": "heartbeat",
       "action": "ok",
@@ -718,54 +766,6 @@
     },
     {
       "ts": "2026-12-20T20:01:54.138Z",
-      "cycle": "process-inbox",
-      "action": "idle",
-      "detail": "inbox empty"
-    },
-    {
-      "ts": "2026-12-20T20:01:54.138Z",
-      "cycle": "gmail-sync",
-      "action": "skipped",
-      "detail": "Google not configured (GOOGLE_CLIENT_ID/SECRET/REFRESH_TOKEN)"
-    },
-    {
-      "ts": "2026-12-20T20:01:54.137Z",
-      "cycle": "calendar-sync",
-      "action": "synced",
-      "detail": "0 imported from 0 feed(s), 0 Akira-owned"
-    },
-    {
-      "ts": "2026-12-20T19:55:36.780Z",
-      "cycle": "web-monitor",
-      "action": "skipped",
-      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
-    },
-    {
-      "ts": "2026-12-20T17:27:30.785Z",
-      "cycle": "compact-memory",
-      "action": "skipped",
-      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
-    },
-    {
-      "ts": "2026-12-20T17:27:30.784Z",
-      "cycle": "health-review",
-      "action": "skipped",
-      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
-    },
-    {
-      "ts": "2026-12-20T16:07:15.683Z",
-      "cycle": "heartbeat",
-      "action": "ok",
-      "detail": "20 ms"
-    },
-    {
-      "ts": "2026-12-20T16:07:15.681Z",
-      "cycle": "reminders",
-      "action": "checked",
-      "detail": "0 fired, 0 open"
-    },
-    {
-      "ts": "2026-12-20T16:07:15.678Z",
       "cycle": "process-inbox",
       "action": "idle",
       "detail": "inbox empty"
