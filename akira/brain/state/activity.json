@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "ts": "2027-01-01T12:32:03.032Z",
+      "cycle": "web-monitor",
+      "action": "skipped",
+      "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
+    },
+    {
       "ts": "2027-01-01T10:37:40.934Z",
       "cycle": "heartbeat",
       "action": "ok",
@@ -1793,12 +1799,6 @@
       "cycle": "web-monitor",
       "action": "skipped",
       "detail": "ANTHROPIC_API_KEY is not set in GitHub Actions secrets; add it to enable this cycle"
-    },
-    {
-      "ts": "2026-12-22T21:03:15.464Z",
-      "cycle": "heartbeat",
-      "action": "ok",
-      "detail": "7 ms"
     }
   ]
 }
